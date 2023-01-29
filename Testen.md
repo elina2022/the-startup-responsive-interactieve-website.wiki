@@ -1,0 +1,1 @@
+Omdat ik tijdens dit project niet weer dezelfde fout van een website bouwen die alleen op een aantal schermen werkt wilde maken, heb ik erg veel getest op zoveel mogelijk verschillende breedtes en apparaten. Ook heb ik tussentijds een versie naar mijn opdrachtgever gestuurd voor wat feedback. Dat hielp erg.
