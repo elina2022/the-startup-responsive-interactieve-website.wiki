@@ -1,0 +1,5 @@
+Tijdens het bouwen ben ik wel begonnen met de mobiele versie. Ik heb zoveel mogelijk geprobeerd rekening te houden met het feit dat ook moet werken op een breder scherm zonder elke paar pixels een nieuwe media query toe te voegen. Daarom heb ik veel gebruik gemaakt van flexbox en andere soort containers. 
+
+Toen ik de mobiele versie af had ben ik door gegaan met de media queries. Ik wilde dat het er zo goed mogelijk uitzag op de breedtes tussen mobiel en desktop. Ik heb dit sectie voor sectie aangepakt. Ik begon met de hero page, ik heb die steeds steeds breeder gemaakt in mijn browser totdat het er niet meer uitzag. Ik heb de breedte in pixels gecheckt en daar een media query voor toegevoegd. Dit proces heb ik uitgevoerd totdat ik op volle breedte zat. Daarna heb ik hetzelfde gedaan voor de rest van de secties.
+
+Ik heb deze sprint meer gelet op responsiveness en ik ben erg tevreden met het resultaat. Om sommige plekken ging het wat lastiger dan andere maar ik heb er in ieder geval veel van geleerd.
